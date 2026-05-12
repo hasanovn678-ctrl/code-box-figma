@@ -45,7 +45,9 @@ nav ul {
     display: flex;
     gap: 20px;
 }
-
+header{
+    padding: 10px 100px;
+}
 nav a {
     text-decoration: none;
     color: #666;
