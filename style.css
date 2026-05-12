@@ -1,0 +1,182 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f7f6;
+    color: #333;
+}
+
+.container {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header */
+header {
+    background: #fff;
+    padding: 15px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+h4{
+    font-size: 30px;
+    line-height: 2.0;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 22px;
+    color: #004d4d;
+}
+
+.logo span { color: #00d1b2; }
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #666;
+    font-size: 14px;
+}
+b{
+    color: rgb(255, 0, 0);
+}
+.span1{
+    color: black;
+}
+h3{
+    text-align: center;
+    margin-top: 50px;
+    font-size: 30px;
+}
+.stats-card {
+    margin-left: 17%;
+    margin-right: 55%;
+    background: #fff;
+    margin-top: 30px;
+    padding: 40px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.stats-grid {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-bottom: 20px;
+}
+
+.stat-item span {
+    font-size: 24px;
+    font-weight: bold;
+    color: #ff4d4d;
+}
+.create-course-dashed { 
+    background: #fff;
+    height: 350px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 50px;
+    border-radius: 8px;
+    color: #888;
+    margin-left: 17%;
+    margin-right: 55%;
+    margin-bottom: 3%;
+}
+
+.create-course-dashed span{
+    font-size: 40px; 
+}
+.all-courses {
+    margin-top: 40px; padding-bottom: 50px; 
+}
+
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.course-card {
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card-img {
+    height: 140px;
+    background: #eee;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: #999;
+}
+
+.card-body { 
+    padding: 20px; 
+   
+}
+
+.btn {
+    background: #00d1b2;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    width: 100%;
+    margin-top: 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #00a892; 
+    
+}
+.user-profile{
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+footer {
+    background: #003333;
+    color: white;
+    padding: 40px 0;
+    margin-top: 50px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-links a {
+    color: #ccc;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 14px;
+}
+.son{
+   margin-top: 20px;
+   line-height: 4.0;
+}
